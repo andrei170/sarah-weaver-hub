@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint - For Sarah - AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Sarah Weaver by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint - For Sarah">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @sarahdweaver by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Sarah - AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Sarah Weaver</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @sarahdweaver IG (20K) ───────────────────────────┐
+├── @sarahdweaver LinkedIn (8K) ─────────────────────┤
+├── 30-Day Stay book (BiggerPockets / Amazon) ──────┤
+├── 50+ podcast appearances (BP, Rookie, Invest2FI) ┤
+└── Cold ads (Phase 4) - Meta + YouTube ────────────┘
+                              ↓
+                    LINKTREE / BIO ROUTER
+                              ↓
+              ┌──── MTR INVESTOR READINESS SCORE ────┐
+              │     (ScoreApp / Typeform · 10q · 4 min)│
+              │     Captures email + segments         │
+              └────────────────────┬──────────────────┘
+                                   ↓
+                          ┌────────┴────────┐
+                          ↓                 ↓
+                  Score 71-100         Score 0-70
+                  (Cohort-ready)       (Kit / Mentorship pool)
+                          ↓                 ↓
+                  COHORT APPLY         8-TOUCH SEGMENTED NURTURE
+                  (high-tier path)     (Welcome flow, 14 days)
+                                              ↓
+                                   ┌──────────┴──────────┐
+                                   ↓                     ↓
+                          Capital + readiness     Pre-first-deal
+                          (mentorship-ready)     (Kit pool)
+                                   ↓                     ↓
+                          $2,497 MENTORSHIP    $99 MTR STARTER KIT
+                          (existing tier)       (existing tier)
+                                                         ↓
+                                                KIT BUYER NURTURE
+                                                (6-touch, 21 days)
+                                                         ↓
+                                                MENTORSHIP INVITATION
+                                                (Day 21 segmented offer)
+
+PARALLEL TRACK · COHORT
+$4,997 MTR EMPIRE COHORT (12 wk · 8-12 operators · weekly call + 1:1 office hours)
+  ↓
+  Cohort Graduates → mentorship continuation OR alumni community
+  ↓
+  Case studies + receipts feed back into top of funnel
+
+PARALLEL TRACK · BOOK / PODCAST
+30-Day Stay buyers + podcast listeners → 8-touch nurture (Track A)
+  ↓ routes to Kit, mentorship, or cohort by quiz score on entry
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MTR Empire Cohort landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Webflow / custom HTML</td>
+</tr>
+<tr>
+<td>VSL hero asset</td>
+<td>1</td>
+<td>AG1 + Sarah</td>
+<td>Wistia + Riverside</td>
+</tr>
+<tr>
+<td>Stripe + ThriveCart cohort enrolment + email auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + ThriveCart + Kit</td>
+</tr>
+<tr>
+<td>30-Day Stay back-cover QR</td>
+<td>1</td>
+<td>AG1 + BiggerPockets</td>
+<td>Print update for next reprint</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>MTR Investor Readiness Score quiz</td>
+<td>2</td>
+<td>AG1</td>
+<td>ScoreApp or Typeform</td>
+</tr>
+<tr>
+<td>8-touch segmented nurture sequence</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit (or Kajabi)</td>
+</tr>
+<tr>
+<td>Bio link router</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>14-day welcome flow</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Track A · Book / Podcast nurture</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit</td>
+</tr>
+<tr>
+<td>Track C · Kit buyer nurture</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit + ThriveCart webhook</td>
+</tr>
+<tr>
+<td>Photoshoot + B-roll</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>Travelling shoot to Sarah's location</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Sarah</td>
+<td>Notion + Frame.io</td>
+</tr>
+<tr>
+<td>Podcast pivot - 30-Day Stay Director's Cut</td>
+<td>3</td>
+<td>AG1 + Sarah</td>
+<td>Riverside + DaVinci Resolve</td>
+</tr>
+<tr>
+<td>Meta + YouTube ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Course host:</strong> Kajabi (preferred - all-in-one) or Teachable</li>
+<li><strong>Landing pages:</strong> Webflow (control) or Kajabi (speed)</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for RE-investor audiences) or Kajabi-native</li>
+<li><strong>Quiz / Scorecard:</strong> ScoreApp (preferred for scoring + segmentation) or Typeform</li>
+<li><strong>Payment:</strong> ThriveCart (existing - keep) + Stripe for cohort tier</li>
+<li><strong>Video host:</strong> Wistia (cohort landing) + YouTube (long-form) + Loom (1:1 office hours recordings)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> Kit (preferred - low overhead) or GHL if scaling sales-team support</li>
+<li><strong>Community / Cohort container:</strong> Skool (preferred - low overhead) or Circle</li>
+<li><strong>Scheduling:</strong> Calendly (existing - keep) or Cal.com</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear (engineering)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Scorecard → Email · ScoreApp triggers Kit on quiz completion with score tag + segment tag</li>
+<li>Email → Cohort apply · Kit triggers cohort application form on score 71+ tag</li>
+<li>Email → Mentorship · Kit triggers ThriveCart upsell on capital-tier + readiness tag</li>
+<li>ThriveCart → Kit · Kit auto-enrols Kit buyers into Track C 6-touch sequence</li>
+<li>Cohort application → Stripe · ThriveCart handles cohort enrolment + Stripe charge</li>
+<li>Cohort enrolment → Skool · Auto-add cohort members to Skool community</li>
+<li>All events → GA4 + Meta Pixel via GTM · captures full funnel attribution</li>
+<li>CRM → Email · Kit syncs with Calendly so 1:1 consultation bookings tag in Kit</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Sarah:</strong> filming (VSL + cohort welcome video), weekly cohort call (90 min/wk for 12 weeks per cohort), monthly 1:1 office hours, top-line decisions on copy + brand, cohort curriculum approval</li>
+<li><strong>AG1 (Andrei):</strong> everything else - landing page build, email writing, automation setup, content production cycles, ads management, weekly reporting, cohort fulfilment ops support</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>VSL filming delays</strong> → use existing podcast appearance footage as Phase 1 placeholder; replace with custom VSL by end of Phase 1</li>
+<li><strong>30-Day Stay back-cover QR delay</strong> (BiggerPockets cycle) → run digital QR campaign first via paid + organic; physical update follows next print run</li>
+<li><strong>Cohort under-enrols on first cycle</strong> → cap at 6-8 instead of 8-12 for cohort #1; tighten subsequent cohort marketing using cohort #1 receipts</li>
+<li><strong>Sarah's nomad schedule clashes with cohort cadence</strong> → fix the weekly call time at the start of each cohort, recorded for time-zone-mismatched operators, 1:1 office hours scheduled at Sarah's discretion</li>
+<li><strong>Quiz over-segmentation</strong> → start with 3 tiers; expand to 5 only after 1,000 quiz completions confirms volume by tier</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 · MTR Empire Cohort landing live · 8-12 enrolments in first 30 days</li>
+<li>Phase 2 · 1,000+ quiz completions · 8-12% IG-to-email conversion</li>
+<li>Phase 3 · 40+ short-form posts shipped · 2 long-form podcasts published</li>
+<li>Phase 4 · Meta CPL under $50 · ROAS 3x by week 12</li>
+<li>Year-1 floor target · $250-510K incremental on top of existing $99 Kit + $2,497 mentorship + book revenue</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-02 &middot; Built for @sarahdweaver</div>
+  </footer>
+</article>
+
+</body>
+</html>
